@@ -1,10 +1,24 @@
 {
   "replace": false,
   "values": [
-    "#forge:ingots/hallowed_gold",
+    "#forge:ingots/fairy",
     "#forge:ingots/alumite",
-    "#forge:ingots/red_aurum",
     "#forge:ingots/drulloy",
-    "#forge:ingots/pokefennium"
+    "#forge:ingots/pokefennium",
+    "#forge:ingots/red_aurum",
+    "#forge:ingots/alfsteel",
+    "#forge:ingots/crystal_matrix",
+    "#forge:ingots/flux_infused",
+    "#forge:ingots/hallowed_gold",
+    "#forge:ingots/infinity",
+    "#forge:ingots/juperium",
+    "#forge:ingots/neptunium",
+    "#forge:ingots/neutronium",
+    "#forge:ingots/pink_slime",
+    "#forge:ingots/refined_radiance",
+    "#forge:ingots/saturlyte",
+    "#forge:ingots/shadow_steel",
+    "#forge:ingots/soul_stained_steel",
+    "#forge:ingots/starmetal"
   ]
 }

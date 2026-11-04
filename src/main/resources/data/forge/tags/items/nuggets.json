@@ -1,10 +1,18 @@
 {
   "replace": false,
   "values": [
-    "#forge:nuggets/hallowed_gold",
+    "#forge:nuggets/fairy",
     "#forge:nuggets/alumite",
-    "#forge:nuggets/red_aurum",
     "#forge:nuggets/drulloy",
-    "#forge:nuggets/pokefennium"
+    "#forge:nuggets/pokefennium",
+    "#forge:nuggets/red_aurum",
+    "#forge:nuggets/alfsteel",
+    "#forge:nuggets/flux_infused",
+    "#forge:nuggets/hallowed_gold",
+    "#forge:nuggets/juperium",
+    "#forge:nuggets/neptunium",
+    "#forge:nuggets/neutronium",
+    "#forge:nuggets/saturlyte",
+    "#forge:nuggets/soul_stained_steel"
   ]
 }

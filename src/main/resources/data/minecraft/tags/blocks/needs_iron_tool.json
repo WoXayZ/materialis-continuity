@@ -1,9 +1,10 @@
 {
   "replace": false,
   "values": [
-    "materialis:alumite_block",
-    "materialis:red_aurum_block",
-    "materialis:drulloy_block",
-    "materialis:pokefennium_block"
+    "#forge:storage_blocks/fairy",
+    "#forge:storage_blocks/alumite",
+    "#forge:storage_blocks/drulloy",
+    "#forge:storage_blocks/pokefennium",
+    "#forge:storage_blocks/red_aurum"
   ]
 }
