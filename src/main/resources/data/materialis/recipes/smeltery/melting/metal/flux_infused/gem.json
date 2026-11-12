@@ -1,0 +1,35 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "forge:or",
+      "values": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "redstone_arsenal"
+        },
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:tag_empty",
+            "tag": "forge:gems/flux_infused"
+          }
+        }
+      ]
+    }
+  ],
+  "ingredient": [
+    {
+      "item": "redstone_arsenal:flux_gem"
+    },
+    {
+      "tag": "forge:gems/flux_infused"
+    }
+  ],
+  "result": {
+    "fluid": "materialis:molten_flux_infused",
+    "amount": 90
+  },
+  "temperature": 880,
+  "time": 63
+}

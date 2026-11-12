@@ -4,6 +4,7 @@
     {
       "id": "redstone_arsenal:flux_gear",
       "required": false
-    }
+    },
+    "#forge:gears/flux"
   ]
 }

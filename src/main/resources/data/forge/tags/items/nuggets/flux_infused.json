@@ -4,6 +4,7 @@
     {
       "id": "redstone_arsenal:flux_nugget",
       "required": false
-    }
+    },
+    "#forge:nuggets/flux"
   ]
 }

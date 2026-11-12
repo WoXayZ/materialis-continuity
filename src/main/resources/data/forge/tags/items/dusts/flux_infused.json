@@ -4,6 +4,7 @@
     {
       "id": "redstone_arsenal:flux_dust",
       "required": false
-    }
+    },
+    "#forge:dusts/flux"
   ]
 }

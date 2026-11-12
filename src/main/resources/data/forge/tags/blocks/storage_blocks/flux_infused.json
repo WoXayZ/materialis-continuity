@@ -4,6 +4,7 @@
     {
       "id": "redstone_arsenal:flux_metal_block",
       "required": false
-    }
+    },
+    "#forge:storage_blocks/flux"
   ]
 }

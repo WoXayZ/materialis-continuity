@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "#forge:gears/flux",
     "#forge:gears/flux_infused"
   ]
 }

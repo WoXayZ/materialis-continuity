@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "redstone_arsenal:flux_plate",
+      "required": false
+    },
+    "#forge:plates/flux"
+  ]
+}

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "#forge:plates/flux",
+    "#forge:plates/flux_infused",
     "#forge:plates/soul_stained_steel"
   ]
 }

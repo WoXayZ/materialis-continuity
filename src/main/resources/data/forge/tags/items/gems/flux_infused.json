@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "redstone_arsenal:flux_gem",
+      "required": false
+    },
+    "#forge:gems/flux"
+  ]
+}

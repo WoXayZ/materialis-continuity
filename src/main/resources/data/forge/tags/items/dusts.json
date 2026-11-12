@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "#forge:dusts/flux",
     "#forge:dusts/flux_infused"
   ]
 }
