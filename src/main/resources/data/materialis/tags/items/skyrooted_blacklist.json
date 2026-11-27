@@ -1,0 +1,46 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:shulker_boxes",
+    {
+      "id": "industrialforegoing:infinity_backpack",
+      "required": false
+    },
+    {
+      "id": "occultism:satchel",
+      "required": false
+    },
+    {
+      "id": "#sophisticatedbackpacks:backpacks",
+      "required": false
+    },
+    {
+      "id": "travelersbackpack:standard",
+      "required": false
+    },
+    {
+      "id": "backpacked:backpack",
+      "required": false
+    },
+    {
+      "id": "simplybackpacks:common_backpack",
+      "required": false
+    },
+    {
+      "id": "simplybackpacks:uncommon_backpack",
+      "required": false
+    },
+    {
+      "id": "simplybackpacks:rare_backpack",
+      "required": false
+    },
+    {
+      "id": "simplybackpacks:epic_backpack",
+      "required": false
+    },
+    {
+      "id": "simplybackpacks:ultimate_backpack",
+      "required": false
+    }
+  ]
+}
